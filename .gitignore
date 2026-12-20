@@ -10,6 +10,10 @@ dist/
 aidlc/.aidlc-sessions/
 aidlc/active-space
 **/intents/active-intent
+backend/.venv/
+backend/roombooker.db
+frontend/node_modules/
+frontend/dist/
 
 # BEGIN AI-DLC:gitignore
 # AI-DLC: local working files

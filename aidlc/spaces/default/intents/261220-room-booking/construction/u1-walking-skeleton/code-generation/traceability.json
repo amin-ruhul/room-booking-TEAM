@@ -1,0 +1,17 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-walking-skeleton",
+  "upstream_ids": ["AC4.1.1","AC4.1.2","NFR5.1","NFR5.2","NFR2.1","NFR2.2","BR1.1","BR1.2","BR1.3","BR1.4"],
+  "coverage": [
+    { "id": "AC4.1.1", "status": "OK", "target": "frontend/src/HealthBadge.jsx" },
+    { "id": "AC4.1.2", "status": "OK", "target": "frontend/src/HealthBadge.jsx" },
+    { "id": "NFR5.1", "status": "OK", "target": "backend/tests/test_health.py" },
+    { "id": "NFR5.2", "status": "OK", "target": "frontend/src/HealthBadge.jsx" },
+    { "id": "NFR2.1", "status": "OK", "target": "backend/roombooker/api.py" },
+    { "id": "NFR2.2", "status": "OK", "target": "backend/roombooker/api.py" },
+    { "id": "BR1.1", "status": "OK", "target": "backend/roombooker/api.py" },
+    { "id": "BR1.2", "status": "OK", "target": "frontend/src/HealthBadge.jsx" },
+    { "id": "BR1.3", "status": "OK", "target": "backend/roombooker/api.py" },
+    { "id": "BR1.4", "status": "OK", "target": "frontend/src/App.jsx" }
+  ]
+}

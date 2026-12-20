@@ -58,11 +58,29 @@
 <!-- Format: - NEVER [behavior] (affirmed [date]) -->
 <!-- Example: - NEVER throw exceptions across service layer boundaries (affirmed 2026-05-17) -->
 
+- NEVER change an existing test assertion to make a test pass. (affirmed 2026-12-20)
+
+- NEVER use `requests`; use `httpx`. (affirmed 2026-12-20)
+
+- NEVER use an ORM for the booking rule; use plain SQL with a constraint. (affirmed 2026-12-20)
+
+- NEVER use a CSS framework or UI kit; use plain CSS in `src/styles.css`. (affirmed 2026-12-20)
+
+- NEVER use TypeScript; use plain JavaScript. (affirmed 2026-12-20)
+
+- NEVER use Docker for local development; Docker is only for the deploy on the mob laptop. (affirmed 2026-12-20)
+
 ## Mandated
 
 <!-- Populated by practices-discovery affirmation gate. -->
 <!-- Format: - ALWAYS [behavior] (affirmed [date]) -->
 <!-- Example: - ALWAYS use Result<T,E> for fallible operations in service layer (affirmed 2026-05-17) -->
+
+- ALWAYS enforce that bookings never overlap in the database schema, on SQLite and on PostgreSQL, not only with a Python check before inserting. (affirmed 2026-12-20)
+
+- ALWAYS return errors from every endpoint as JSON `{"detail": "<message>"}`. (affirmed 2026-12-20)
+
+- ALWAYS write the test first for every behaviour. (affirmed 2026-12-20)
 
 ## Corrections
 

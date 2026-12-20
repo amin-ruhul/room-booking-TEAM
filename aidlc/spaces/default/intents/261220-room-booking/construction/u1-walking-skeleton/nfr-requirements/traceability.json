@@ -1,0 +1,12 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u1-walking-skeleton",
+  "upstream_ids": ["NFR1","NFR2","NFR3","NFR4","NFR5"],
+  "coverage": [
+    { "id": "NFR1", "status": "N/A", "target": "no bookings in this Unit; covered by u2-booking-api" },
+    { "id": "NFR2", "status": "OK", "target": "NFR2.1, NFR2.2" },
+    { "id": "NFR3", "status": "N/A", "target": "no times in this Unit" },
+    { "id": "NFR4", "status": "OK", "target": "NFR4.1" },
+    { "id": "NFR5", "status": "OK", "target": "NFR5.1, NFR5.2" }
+  ]
+}

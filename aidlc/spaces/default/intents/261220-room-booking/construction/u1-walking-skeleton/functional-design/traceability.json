@@ -1,0 +1,13 @@
+{
+  "stage": "functional-design",
+  "unit": "u1-walking-skeleton",
+  "upstream_ids": ["AC4.1.1", "AC4.1.2"],
+  "coverage": [
+    { "id": "AC4.1.1", "status": "OK", "target": "BR1.1, BR1.2" },
+    { "id": "AC4.1.2", "status": "OK", "target": "BR1.2" }
+  ],
+  "reverse": [
+    { "id": "BR1.3", "status": "N/A", "target": "NFR2 error shape, shared by all stories" },
+    { "id": "BR1.4", "status": "N/A", "target": "app shell from refined mockups; pages filled by u3-web-pages" }
+  ]
+}

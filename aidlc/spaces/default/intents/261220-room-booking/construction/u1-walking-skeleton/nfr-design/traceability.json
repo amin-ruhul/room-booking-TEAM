@@ -1,0 +1,11 @@
+{
+  "stage": "nfr-design",
+  "unit": "u1-walking-skeleton",
+  "upstream_ids": ["NFR5.1","NFR5.2","NFR2.1","NFR2.2"],
+  "coverage": [
+    { "id": "NFR5.1", "status": "OK", "target": "constant health route with p95 timing test (performance-design.md)" },
+    { "id": "NFR5.2", "status": "OK", "target": "single badge request with 5-second abort (performance-design.md, reliability-design.md)" },
+    { "id": "NFR2.1", "status": "OK", "target": "error layer for HTTPException, RequestValidationError and Exception (security-design.md)" },
+    { "id": "NFR2.2", "status": "OK", "target": "500 handler logs trace, returns Internal server error (security-design.md)" }
+  ]
+}

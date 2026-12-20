@@ -1,0 +1,11 @@
+{
+  "stage": "infrastructure-design",
+  "unit": "u1-walking-skeleton",
+  "upstream_ids": ["NFR5.1","NFR5.2","NFR2.1","NFR2.2"],
+  "coverage": [
+    { "id": "NFR5.1", "status": "OK", "target": "single uvicorn process on port 8000 (infrastructure-specification.md); p95 timing in monitoring-design.md" },
+    { "id": "NFR5.2", "status": "OK", "target": "Vite dev proxy forwarding /api to port 8000 (infrastructure-specification.md)" },
+    { "id": "NFR2.1", "status": "N/A", "target": "application error layer only; needs no infrastructure" },
+    { "id": "NFR2.2", "status": "OK", "target": "stdout error logging with uvicorn --no-access-log (monitoring-design.md)" }
+  ]
+}

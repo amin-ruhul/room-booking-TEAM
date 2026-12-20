@@ -1,0 +1,27 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-walking-skeleton",
+  "version": 1,
+  "writes": [
+    { "path": "Makefile" },
+    { "path": ".gitignore" },
+    { "path": "backend/pyproject.toml" },
+    { "path": "backend/roombooker/__init__.py" },
+    { "path": "backend/roombooker/api.py" },
+    { "path": "backend/roombooker/db.py" },
+    { "path": "backend/tests/test_health.py" },
+    { "path": "backend/tests/test_errors.py" },
+    { "path": "backend/tests/test_db.py" },
+    { "path": "backend/roombooker.egg-info/" },
+    { "path": "frontend/package.json" },
+    { "path": "frontend/package-lock.json" },
+    { "path": "frontend/vite.config.js" },
+    { "path": "frontend/index.html" },
+    { "path": "frontend/src/main.jsx" },
+    { "path": "frontend/src/App.jsx" },
+    { "path": "frontend/src/HealthBadge.jsx" },
+    { "path": "frontend/src/styles.css" },
+    { "path": "frontend/src/App.test.jsx" },
+    { "path": "frontend/src/HealthBadge.test.jsx" }
+  ]
+}

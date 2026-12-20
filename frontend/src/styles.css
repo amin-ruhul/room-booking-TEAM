@@ -1,0 +1,92 @@
+/* Tokens: inception/refined-mockups/design-system-mapping.md */
+:root {
+  --color-text: #1f2328;
+  --color-bg: #ffffff;
+  --color-muted: #57606a;
+  --color-primary: #0b5cad;
+  --color-danger: #b42318;
+  --color-ok: #1a7f37;
+  --focus: 3px solid #0b5cad;
+  --space: 8px;
+  --radius: 4px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+a {
+  color: var(--color-primary);
+}
+
+:focus-visible {
+  outline: var(--focus);
+  outline-offset: 2px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(var(--space) * 2);
+  padding: calc(var(--space) * 2);
+  border-bottom: 1px solid var(--color-muted);
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--space) * 2);
+}
+
+.nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.badge {
+  margin-left: auto;
+  padding: calc(var(--space) / 2) var(--space);
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius);
+  color: var(--color-muted);
+}
+
+.badge--ok {
+  border-color: var(--color-ok);
+  color: var(--color-ok);
+}
+
+.badge--down {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+
+.main {
+  padding: calc(var(--space) * 2);
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .badge {
+    margin-left: 0;
+  }
+}
